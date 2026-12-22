@@ -1,1 +1,9 @@
-# christmas-vocabulary-practice
+# Christmas Word Adventure
+
+A Christmas English vocabulary adventure created by Apostolos Kritsiniotis in Lovable (Learn Joy Speaks), independently hosted on GitHub Pages.
+
+## Play
+Learn Words, Quiz Time, Memory Match, Spelling Bee and Word Scramble. The same 20 illustrated vocabulary items and original game logic are retained. The app uses locally bundled British English recordings (Microsoft Edge TTS) and a locally bundled Nunito font. No account, paid API, database or Lovable runtime is required. Progress stays in the browser's local storage.
+
+## Build and maintain
+`source.zip` contains the adapted React + Vite + TypeScript source, package lock, original images, generated MP3s and build configuration. Extract, then `npm ci` and `npm run build`. Deploy the contents of `dist/` to a static host. The original private repository was not changed. The built files in the root of this repository are deployed by GitHub Pages.
